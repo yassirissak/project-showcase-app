@@ -1,0 +1,52 @@
+{
+  "store_info": [
+    {
+      "id": 1,
+      "name": "Coffee R Us",
+      "description": "The go-to store for premium coffee from around the world. We source the finest beans and roast them to perfection.",
+      "phone_number": "555-5555"
+    }
+  ],
+  "coffee": [
+    {
+      "id": 1,
+      "name": "Vanilla Bean",
+      "description": "Medium Roast with a smooth, nutty flavor and hints of vanilla.",
+      "origin": "Colombia",
+      "price": 10.00,
+      "image": "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400"
+    },
+    {
+      "id": 2,
+      "name": "House Blend",
+      "description": "Dark Roast with a rich, bold flavor. Our most popular blend.",
+      "origin": "Vietnam",
+      "price": 12.00,
+      "image": "https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=400"
+    },
+    {
+      "id": 3,
+      "name": "Ethiopian Sunrise",
+      "description": "Light Roast with fruity and floral notes. A true African gem.",
+      "origin": "Ethiopia",
+      "price": 14.00,
+      "image": "https://images.unsplash.com/photo-1611854779393-1b2da9d400fe?w=400"
+    },
+    {
+      "id": 4,
+      "name": "Espresso Gold",
+      "description": "Extra Dark Roast perfect for espresso. Intense and aromatic.",
+      "origin": "Brazil",
+      "price": 11.00,
+      "image": "https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=400"
+    },
+    {
+      "id": 5,
+      "name": "Mocha Delight",
+      "description": "Medium-Dark Roast with chocolate undertones. A dessert in a cup.",
+      "origin": "Guatemala",
+      "price": 13.00,
+      "image": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400"
+    }
+  ]
+}
