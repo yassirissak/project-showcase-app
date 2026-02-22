@@ -36,19 +36,19 @@
 
 .product-details h1 {
   font-size: 2rem;
-  color: #3e2723;
+  color: #1a3c34;
   margin-bottom: 1rem;
 }
 
 .detail-origin {
   font-size: 1rem;
-  color: #6d4c41;
+  color: #2d6a5a;
   margin-bottom: 0.75rem;
 }
 
 .detail-description {
   font-size: 1.05rem;
-  color: #5d4037;
+  color: #3d8b7a;
   margin-bottom: 1rem;
   line-height: 1.6;
 }
@@ -56,7 +56,7 @@
 .detail-price {
   font-size: 1.8rem;
   font-weight: bold;
-  color: #4e342e;
+  color: #1a3c34;
   margin-bottom: 1.5rem;
 }
 
@@ -76,22 +76,22 @@
 }
 
 .edit-btn {
-  background-color: #ffcc80;
-  color: #3e2723;
+  background-color: #f0c040;
+  color: #1a3c34;
 }
 
 .edit-btn:hover {
-  background-color: #ffd54f;
+  background-color: #f5d060;
   transform: translateY(-2px);
 }
 
 .back-btn {
-  background-color: #d7ccc8;
-  color: #3e2723;
+  background-color: #c8ddd8;
+  color: #1a3c34;
 }
 
 .back-btn:hover {
-  background-color: #bcaaa4;
+  background-color: #a8cdc5;
   transform: translateY(-2px);
 }
 
@@ -105,7 +105,7 @@
 
 .edit-form h1 {
   font-size: 1.8rem;
-  color: #4e342e;
+  color: #1a3c34;
   margin-bottom: 1.5rem;
 }
 
@@ -117,14 +117,14 @@
   display: block;
   margin-bottom: 0.5rem;
   font-weight: 600;
-  color: #4e342e;
+  color: #1a3c34;
 }
 
 .form-group input,
 .form-group textarea {
   width: 100%;
   padding: 0.75rem;
-  border: 2px solid #d7ccc8;
+  border: 2px solid #c8ddd8;
   border-radius: 8px;
   font-size: 1rem;
   transition: border-color 0.3s;
@@ -134,7 +134,7 @@
 .form-group input:focus,
 .form-group textarea:focus {
   outline: none;
-  border-color: #8d6e63;
+  border-color: #2d6a5a;
 }
 
 .form-group textarea {
@@ -159,12 +159,12 @@
 }
 
 .save-btn {
-  background-color: #66bb6a;
+  background-color: #2d6a5a;
   color: white;
 }
 
 .save-btn:hover {
-  background-color: #43a047;
+  background-color: #1a3c34;
 }
 
 .cancel-btn {
@@ -183,13 +183,13 @@
 }
 
 .not-found h2 {
-  color: #4e342e;
+  color: #1a3c34;
   margin-bottom: 1rem;
 }
 
 .not-found button {
   padding: 0.75rem 1.5rem;
-  background-color: #6d4c41;
+  background-color: #2d6a5a;
   color: white;
   border: none;
   border-radius: 25px;
@@ -199,7 +199,7 @@
 }
 
 .not-found button:hover {
-  background-color: #4e342e;
+  background-color: #1a3c34;
 }
 
 /* Responsive adjustments */

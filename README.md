@@ -1,8 +1,8 @@
-# Coffee R Us - Admin Portal
+# Coffee Connect 
 
 ## About This Project
 
-I built this project as a summative lab for my React course. It is a Single Page Application (SPA) that serves as an administrator portal for a coffee e-commerce store called **Coffee R Us**. I chose to build a coffee shop because I wanted to work with a product I'm passionate about, and it gave me a great opportunity to practice all the React concepts I've been learning.
+I built this project as a summative lab for my React course. It is a Single Page Application (SPA) that serves as an  portal for a coffee e-commerce store called **Coffee Connect**. 
 
 The app lets an administrator manage the product catalog — they can view all products, add new ones, edit existing product details (like price, description, and origin), and search through the catalog in real time.
 
@@ -34,43 +34,6 @@ The app lets an administrator manage the product catalog — they can view all p
 - **useId** — for generating unique IDs for form labels (accessibility best practice).
 - **Custom Hook (`useStore`)** — I created this hook to make it easy to access the store context from any component.
 
-## Project Structure
-
-```
-showcase-app/
-├── db.json                  # Simulated backend data
-├── index.html               # HTML entry point
-├── package.json             # Dependencies and scripts
-├── vite.config.js           # Vite configuration (includes test setup)
-├── public/                  # Static assets
-└── src/
-    ├── main.jsx             # App entry point
-    ├── App.jsx              # Root component with routing
-    ├── App.css              # App layout styles
-    ├── index.css            # Global styles
-    ├── components/          # All React components
-    │   ├── Navbar.jsx       # Navigation bar with search
-    │   ├── Home.jsx         # Landing page
-    │   ├── Products.jsx     # Product listing page
-    │   ├── ProductDetail.jsx # Single product view/edit
-    │   └── AddProduct.jsx   # Add new product form
-    ├── context/
-    │   └── StoreContext.jsx # Global state provider
-    ├── hooks/
-    │   └── useStore.js      # Custom hook for context access
-    ├── styles/              # CSS files for each component
-    │   ├── Navbar.css
-    │   ├── Home.css
-    │   ├── Products.css
-    │   ├── ProductDetail.css
-    │   └── AddProduct.css
-    └── tests/               # Unit tests
-        ├── setup.js         # Test environment setup
-        ├── Navbar.test.jsx
-        ├── Home.test.jsx
-        ├── Products.test.jsx
-        └── AddProduct.test.jsx
-```
 
 ## Setup Instructions
 
@@ -129,21 +92,12 @@ Or to run tests once without watch mode:
 npm run test:run
 ```
 
-## API Endpoints (JSON Server)
-
-| Method | Endpoint            | Description              |
-|--------|---------------------|--------------------------|
-| GET    | `/store_info`       | Get store information    |
-| GET    | `/coffee`           | Get all coffee products  |
-| GET    | `/coffee/:id`       | Get a single product     |
-| POST   | `/coffee`           | Add a new product        |
-| PATCH  | `/coffee/:id`       | Update a product         |
 
 ## Known Limitations
 
 - The backend is simulated using JSON Server, so data is stored locally in `db.json`. In a real application, I would connect to an actual database.
 - Image URLs are linked to external sources (Unsplash). If the external images become unavailable, placeholder images would need to be added.
-- There is no authentication — any user can access the admin portal. In a real-world scenario, I would add login functionality.
+- There is no authentication — any user can access the  portal. In a real-world scenario, I would add login functionality.
 
 ## What I Learned
 

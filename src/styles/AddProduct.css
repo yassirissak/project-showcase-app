@@ -7,7 +7,7 @@
 
 .add-product-page h1 {
   font-size: 2rem;
-  color: #4e342e;
+  color: #1a3c34;
   margin-bottom: 1.5rem;
   text-align: center;
 }
@@ -47,14 +47,14 @@
   display: block;
   margin-bottom: 0.5rem;
   font-weight: 600;
-  color: #4e342e;
+  color: #1a3c34;
 }
 
 .add-product-form input,
 .add-product-form textarea {
   width: 100%;
   padding: 0.75rem;
-  border: 2px solid #d7ccc8;
+  border: 2px solid #c8ddd8;
   border-radius: 8px;
   font-size: 1rem;
   transition: border-color 0.3s;
@@ -64,7 +64,7 @@
 .add-product-form input:focus,
 .add-product-form textarea:focus {
   outline: none;
-  border-color: #8d6e63;
+  border-color: #2d6a5a;
 }
 
 .add-product-form textarea {
@@ -74,13 +74,13 @@
 
 .add-product-form input::placeholder,
 .add-product-form textarea::placeholder {
-  color: #bcaaa4;
+  color: #7aa99c;
 }
 
 .submit-btn {
   width: 100%;
   padding: 0.85rem;
-  background-color: #6d4c41;
+  background-color: #2d6a5a;
   color: white;
   border: none;
   border-radius: 25px;
@@ -91,7 +91,7 @@
 }
 
 .submit-btn:hover {
-  background-color: #4e342e;
+  background-color: #1a3c34;
   transform: translateY(-2px);
 }
 

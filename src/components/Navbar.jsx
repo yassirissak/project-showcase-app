@@ -24,7 +24,7 @@ function Navbar() {
   return (
     <nav className="navbar">
       <div className="navbar-brand">
-        <Link to="/">☕ Coffee R Us</Link>
+        <Link to="/">☕ Coffee Connect</Link>
       </div>
 
       <div className="navbar-links">

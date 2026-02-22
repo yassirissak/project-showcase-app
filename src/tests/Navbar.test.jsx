@@ -25,7 +25,7 @@ function renderNavbar(contextValues = {}) {
 describe('Navbar', () => {
   it('renders the brand name', () => {
     renderNavbar()
-    expect(screen.getByText(/Coffee R Us/i)).toBeInTheDocument()
+    expect(screen.getByText(/Coffee Connect/i)).toBeInTheDocument()
   })
 
   it('renders navigation links', () => {

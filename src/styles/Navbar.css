@@ -4,7 +4,7 @@
   align-items: center;
   justify-content: space-between;
   padding: 1rem 2rem;
-  background-color: #3e2723;
+  background-color: #1a3c34;
   color: white;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
   position: sticky;
@@ -15,12 +15,12 @@
 .navbar-brand a {
   font-size: 1.5rem;
   font-weight: bold;
-  color: #ffcc80;
+  color: #f0c040;
   transition: color 0.3s;
 }
 
 .navbar-brand a:hover {
-  color: #ffe0b2;
+  color: #f5d060;
 }
 
 .navbar-links {
@@ -29,7 +29,7 @@
 }
 
 .navbar-links a {
-  color: #d7ccc8;
+  color: #c8ddd8;
   font-weight: 500;
   padding: 0.5rem 0;
   transition: color 0.3s;
@@ -38,8 +38,8 @@
 
 .navbar-links a:hover,
 .navbar-links a.active {
-  color: #ffcc80;
-  border-bottom-color: #ffcc80;
+  color: #f0c040;
+  border-bottom-color: #f0c040;
 }
 
 /* Search bar in the navbar */
@@ -55,19 +55,19 @@
   border-radius: 20px;
   font-size: 0.9rem;
   width: 220px;
-  background-color: #4e342e;
+  background-color: #244f44;
   color: white;
   outline: none;
   transition: width 0.3s, background-color 0.3s;
 }
 
 .navbar-search input::placeholder {
-  color: #a1887f;
+  color: #7aa99c;
 }
 
 .navbar-search input:focus {
   width: 280px;
-  background-color: #5d4037;
+  background-color: #2d6a5a;
 }
 
 .clear-search-btn {
@@ -75,7 +75,7 @@
   right: 8px;
   background: none;
   border: none;
-  color: #a1887f;
+  color: #7aa99c;
   font-size: 0.9rem;
   padding: 0.2rem;
 }

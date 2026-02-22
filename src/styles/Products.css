@@ -4,14 +4,14 @@
   text-align: center;
   font-size: 2rem;
   margin-bottom: 2rem;
-  color: #4e342e;
+  color: #1a3c34;
 }
 
 .no-results,
 .search-results-count {
   text-align: center;
   margin-bottom: 1.5rem;
-  color: #6d4c41;
+  color: #2d6a5a;
   font-size: 1rem;
 }
 
@@ -48,32 +48,32 @@
 .product-info h2 {
   font-size: 1.3rem;
   margin-bottom: 0.5rem;
-  color: #3e2723;
+  color: #1a3c34;
 }
 
 .product-origin {
   font-size: 0.85rem;
-  color: #8d6e63;
+  color: #3d8b7a;
   margin-bottom: 0.5rem;
 }
 
 .product-description {
   font-size: 0.95rem;
-  color: #5d4037;
+  color: #2d6a5a;
   margin-bottom: 0.75rem;
 }
 
 .product-price {
   font-size: 1.3rem;
   font-weight: bold;
-  color: #4e342e;
+  color: #1a3c34;
   margin-bottom: 1rem;
 }
 
 .product-link {
   display: inline-block;
   padding: 0.5rem 1.5rem;
-  background-color: #6d4c41;
+  background-color: #2d6a5a;
   color: white;
   border-radius: 20px;
   font-size: 0.9rem;
@@ -81,7 +81,7 @@
 }
 
 .product-link:hover {
-  background-color: #4e342e;
+  background-color: #1a3c34;
 }
 
 /* Responsive: single column on mobile */

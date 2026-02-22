@@ -7,7 +7,7 @@ import { StoreContext } from '../context/StoreContext'
 // Mock data for testing the Home component
 const mockStoreInfo = {
   id: 1,
-  name: 'Coffee R Us',
+  name: 'Coffee Connect',
   description: 'The go-to store for coffee',
   phone_number: '555-5555',
 }
@@ -53,7 +53,7 @@ function renderHome(contextValues = {}) {
 describe('Home', () => {
   it('renders the store name in the hero section', () => {
     renderHome()
-    expect(screen.getByText(/Welcome to Coffee R Us/i)).toBeInTheDocument()
+    expect(screen.getByText(/Welcome to Coffee Connect/i)).toBeInTheDocument()
   })
 
   it('renders the store description', () => {
